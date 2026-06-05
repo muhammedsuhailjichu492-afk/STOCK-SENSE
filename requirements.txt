@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+tensorflow
+yfinance
+ta
+streamlit
+shap
+lime
+fastapi
+uvicorn
